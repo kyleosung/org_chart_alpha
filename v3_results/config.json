@@ -1,0 +1,17 @@
+{
+  "data": "v3_data",
+  "out": "v3_results",
+  "horizons": [
+    6,
+    12
+  ],
+  "start_year": 2010,
+  "end_year": 2025,
+  "epochs": 10,
+  "seeds": [
+    11,
+    22,
+    33
+  ],
+  "ridge_only": false
+}

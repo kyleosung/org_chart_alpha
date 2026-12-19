@@ -1,0 +1,597 @@
+firm_id,symbol,company
+7435,MMM,3m co
+1078,ABT,abbott laboratories
+63643,ANF,abercrombie & fitch  -cl a
+1013,ADCT,adc telecommunications inc
+12540,ADBE,adobe inc
+1161,AMD,advanced micro devices
+24216,AES,aes corporation
+1177,AET,aetna inc
+30697,ACS,affiliated computer services
+1449,AFL,aflac inc
+126554,A,agilent technologies inc
+125595,AKAM,akamai technologies inc
+1239,ACV-1,alberto-culver co
+1240,ABS-1,albertson's inc
+28349,ALL,all state corp
+1279,AYE,allegheny energy
+15708,AGN-2,allergan inc
+27845,AGN,allergan plc
+22140,AW,allied waste industries inc
+1318,AT-2,alltel corp
+160329,GOOGL,alphabet inc
+62634,AABA,altaba inc
+14324,ALTR-1,altera corp
+8543,MO,altria group inc
+64768,AMZN,amazon.com inc
+24287,AMBC,ambac financial group inc
+10860,AEE,ameren corp
+1045,AAL,american airlines group inc
+65345,ACAS,american capital ltd.
+1440,AEP,american electric power
+1447,AXP,american express co.
+1468,AM-1,american greetings  -cl a
+1487,AIG,"american international group, inc."
+14565,APCC-,american power conversion cp
+164708,AMP,ameriprise financial inc.
+31673,ABC,amerisourcebergen corp
+1602,AMGN,amgen inc
+1619,ASO-1,amsouth bancorp
+1632,ADI,analog devices
+1651,ANDW,andrew corp
+1663,BUD-2,anheuser-busch cos inc
+3221,AON,aon plc
+31122,APOL,apollo education group inc
+1690,AAPL,apple inc
+8488,ABI-3,applied biosystems inc
+1704,AMAT,applied materials inc
+65904,AMCC,applied micro circuits corp
+118122,APTV,aptiv plc
+1722,ADM,archer-daniels-midland co
+8787,ASN,archstone inc-redh
+157057,AIZ,assurant inc.
+1581,T-2,at&t corp
+9899,T,at&t inc
+134845,AWE-2,at&t wireless services inc
+1878,ADSK,autodesk inc
+1891,ADP,automatic data processing
+9063,AN,autonation inc
+23809,AZO,autozone inc
+3278,CAR,avis budget group inc
+1920,AVP,avon products
+7647,BAC,bank of america corp
+2019,BK,bank of new york mellon corp
+1998,ONE-1,bank one corp
+2044,BCR,bard (c.r.) inc
+13365,BRL,barr pharmaceuticals inc
+2086,BAX,baxter international inc
+11856,BBT,bb&t corp
+1408,BEAM,beam inc
+11818,BSC-1,bear stearns companies inc
+2111,BDX,becton dickinson & co
+2146,BLS,bellsouth corp
+2184,BBY,best buy co inc
+12123,BIG,big lots inc
+2226,BGEN,biogen inc-old
+2255,BDK,black & decker corp
+2269,HRB,block h & r inc
+14650,BMC,bmc software inc
+2285,BA,boeing co
+25279,BSX,boston scientific corp
+2403,BMY,bristol-myers squibb co
+66708,BRCM,broadcom corp
+2435,BF-B,brown forman corp
+2444,BC,brunswick corp
+2490,BRK3,burlington northern santa fe
+65609,CHRW,c h robinson worldwide inc
+3310,CA,ca inc
+20423,CZR,caesars entertainment corp
+2663,CPB,campbell soup co
+30990,COF,capital one financial corp
+2751,CAH,cardinal health inc
+31549,CMX-1,caremark rx inc
+13498,CCL,carnival corp/plc (usa)
+2817,CAT,caterpillar inc
+13599,CELG,celgene corp
+5742,CNP,centerpoint energy inc
+2845,CTX-2,centex corp
+2884,CTL,centurylink inc
+16751,CF-6,charter one financial inc.
+3011,CHIR-1,chiron corp
+3024,CB-1,chubb corp
+28034,CB,chubb ltd.
+64356,CIEN,ciena corp
+2547,CI,cigna corp
+14824,CINF,cincinnati financial corp
+30865,DUK6,cinergy corp
+3062,CTAS,cintas corp
+3054,CCTYQ,circuit city stores inc
+20779,CSCO,cisco systems inc
+149738,CIT,cit group inc
+61676,CTXS,citrix systems inc
+3243,C,city group inc
+3121,CLX,clorox co/de
+149070,CME,cme group inc
+3439,CMS,cms
+3144,KO,coca-cola co
+12756,CCEP,coca-cola european partners
+111864,CTSH,cognizant tech solutions
+3170,CL,colgate-palmolive co
+3226,CMCSA,comcast corp
+3231,CMA,comerica inc
+16784,CBH-1,commerce bancorp
+26011,CPWR-1,compuware corp
+12884,CMVT,comverse technology inc
+3362,CAG,conagra brands inc
+3373,CE-2,concord efs inc
+3413,ED,consolidated edison inc
+2710,STZ,constellation brands
+1995,CEG,constellation energy grp inc
+113419,CVG,convergys corp
+3497,CBE,cooper industries plc
+3502,CTB,cooper tire & rubber co
+3532,GLW,corning inc
+29028,COST,costco wholesale corp
+3555,CFC-3,countrywide financial corp
+23877,CVH,coventry health care inc
+177264,COV,covidien plc
+3580,CR,crane co
+2574,CSX,csx corp
+3650,CMI,cummins inc
+7241,CVS,cvs health corp
+25340,DHI,d r horton inc
+3734,DAN,dana inc
+3735,DHR,danaher corp
+31846,DRI,darden restaurants inc
+62655,DF,dean foods co
+3835,DE,deere & co
+14489,DELL,dell technologies inc
+3851,DAL,delta air lines inc
+3863,DLX,deluxe corp
+3964,DDS,dillards inc  -cl a
+12206,DTV-2,directv
+177376,DFS,discover financial svcs
+3980,DIS,disney (walt) co
+4016,DG,dollar general corp
+4029,D,dominion energy inc
+4040,RRD,donnelley (r r) & sons co
+4058,DOV,dover corp
+4062,DJ,dow jones & co inc
+3897,DTE,dte energy co
+4093,DUK,duke energy corp
+3336,DXC,dxc technology co
+25495,DYN,dynegy
+63501,ETFC,e trade financial corp
+4194,KODK,eastman kodak co
+4199,ETN,eaton corp plc
+114524,EBAY,ebay inc
+9846,EIX,edison international
+16721,EA,electronic arts inc
+5074,EDS-,electronic data systems corp
+174130,EQ-2,embarq corp
+12053,EMC,emc corp/ma
+4321,EMR,emerson electric co
+12589,EHC,encompass health corp
+7366,ETR,entergy corporation
+4423,EFX,equifax inc
+65048,EOP,equity office property tr
+14535,SSP,ew scripps  -cl a
+8539,EXC,exelon
+126296,EXPE,expedia group inc
+4494,EXPD,expeditors intl wash inc
+25356,ESRX,express scripts holding co
+4560,FDO,family dollar stores
+15208,FMCC,federal home loan mortg corp
+4601,FNMA,federal national mortgage association
+66731,FII,federated investors inc
+4598,FDX,fedex corp
+165993,FIS,fidelity national info svcs
+4640,FITB,fifth third bancorp
+25157,FDC,first data corp
+4737,FHN,first horizon national corp
+8099,FE,firstenergy corp
+12635,FISV,fiserv inc
+13204,FSH-2,fisher scientific intl inc
+4764,FBF,fleetboston financial corp
+4818,FLR,fluor corp
+4839,F,ford motor co
+4843,FRX,forest laboratories  -cl a
+4885,BEN,"franklin resources, inc."
+157858,BX1,freescale semiconductor inc
+135484,FTR,frontier communications corp
+145049,GME,gamestop corp
+4990,GPS,gap inc
+29345,GTW,gateway inc
+5046,GD,general dynamics corp
+5047,GE,general electric co
+5071,GIS,general mills inc
+5073,GM,general motors co
+5125,GPC,genuine parts co
+158354,GNW,genworth financial inc
+12233,GENZ,genzyme corp
+24856,GILD,gilead sciences inc
+5169,G-1,gillette co
+5216,GDW,golden west financial corp
+114628,GS,goldman sachs group inc.
+5229,GR,goodrich corp
+5234,GT,goodyear tire & rubber co
+11300,GHC,graham holdings co
+5256,GWW,grainger (w w) inc
+31166,GDT,guidant corp
+128659,JHF,hancock john finl svcs inc
+12389,HOG,harley-davidson inc
+12788,HAR,harman international inds
+61739,HIG,hartford financial services
+5518,HAS,hasbro inc
+22260,HCA,hca healthcare inc
+12338,HMA,health management assoc
+5597,HSY,hershey co
+9411,HSH,hillshire brands co
+5643,HLT,hilton worldwide holdings
+5680,HD,home depot inc
+1300,HON,honeywell international inc
+160255,HSP,hospira inc
+5606,HPQ,hp inc
+5735,HBC1,hsbc finance corp
+122015,HCBK,hudson city bancorp inc
+27914,HUM,humana inc
+5786,HBAN,huntington bancshares
+26061,IAC,iac/interactivecorp
+3105,IHTM,iheartmedia inc
+5878,ITW,illinois tool works
+63800,IMS,ims health holdings inc
+5959,IR,ingersoll-rand plc
+11555,WEC3,integrys energy group
+6008,INTC,intel corp
+163610,ICE,intercontinental exchange
+6136,IPG,interpublic group of cos
+6066,IBM,intl business machines corp
+6097,IGT-1,intl game technology
+27928,INTU,intuit inc
+5860,ITT,itt inc
+28195,JBL,jabil inc
+6216,JEC,jacobs engineering group inc
+137232,JNS,janus capital group
+6682,JEF,jefferies financial group inc
+6241,JP-1,jefferson-pilot corp
+6266,JNJ,johnson & johnson
+6268,JCI,johnson controls intl plc
+24032,JNY,jones group inc
+2968,JPM,jpmorgan chase & co
+121718,JNPR,juniper networks inc
+6768,KATE,kate spade & co
+12689,KBH,kb home
+6375,K,kellogg co
+9783,KEY,key corp
+6799,KSE,keyspan corp
+6435,KMB,kimberly-clark corp
+112033,KG,king pharmaceuticals inc
+6304,KLAC,kla-tencor corp
+6475,KRI,knight-ridder inc
+25283,KSS,kohl's corp
+5568,KHC,kraft heinz co
+6502,KR,kroger co
+6733,LB,l brands inc
+110685,LLL,l3 technologies inc
+14960,LH,laboratory cp of amer hldgs
+61567,EL,lauder (estee) cos inc -cl a
+6653,LM,legg mason inc
+6649,LEG,leggett & platt inc
+30128,LEHMQ,lehman brothers holdings
+6669,LEN,lennar corp
+61552,LXK,lexmark intl inc  -cl a
+6730,LLY,lilly (eli) & co
+6742,LNC,lincolin national corp
+12216,LLTC,linear technology corp
+6774,LMT,lockheed martin corp
+6781,L,loews corp
+6829,LOW,lowe's cos inc
+6529,LSI-1,lsi corp
+62599,LU,lucent technologies inc
+4699,MTB,m&t bank corporation
+4611,M,macy's inc
+6994,MTW,manitowoc co
+24607,HCR-1,manor care inc
+28930,MAR,marriott intl inc
+7065,MMC,marsh & mclennan cos
+7067,MI-1,marshall & ilsley corporation
+7085,MAS,masco corp
+7116,MAT,mattel inc
+14256,MXIM,maxim integrated products
+7127,MAY-2,may department stores co
+7139,MYG-1,maytag corp
+13561,MBI,mbia inc
+23592,KRB,mbna corp
+7146,MKC,mccormick & co inc
+7154,MCD,mcdonald's corp
+7171,MCK,mckesson corp
+7186,MHS,medco health solutions inc
+24008,MEDI,medimmune inc
+7228,MDT,medtronic plc
+7238,MEL-3,mellon financial corp
+7257,MRK,merck & co
+29095,MERQ,mercury interactive corp
+7260,MDP,meredith corp
+7267,BAC2,merrill lynch & co
+133768,MET,metlife inc.
+24379,MTG,mgic investment corp
+27965,MCHP,microchip technology inc
+7343,MU,micron technology inc
+12141,MSFT,microsoft corp
+7409,MIL-2,millipore corp
+7506,MOLX,molex inc
+3505,TAP,molson coors brewing co
+142953,MDLZ,mondelez international inc
+64156,MWW,monster worldwide inc
+139665,MCO,moody's corp
+12124,MS,morgan stanley
+7585,MSI,motorola solutions inc
+7637,MYL,mylan nv
+7711,NCC,national city corp
+7772,NSM-2,national semiconductor corp
+10121,NAVI,navient corp
+6081,NAV,navistar international corp
+7648,NCR,ncr corp
+61591,NTAP,netapp inc
+7866,NYT,new york times co  -cl a
+7875,NWL,newell brands inc
+24870,NXTL,nextel communications inc
+4517,NEE,nextera energy inc
+7904,GAS-2,nicor inc
+7906,NKE,nike inc  -cl b
+7974,NI,nisource inc
+7922,JWN,nordstrom inc
+7923,NSC,norfolk southern corp
+15202,NFB,north fork bancorporation
+7982,NTRS,northern trust corp
+7985,NOC,northrop grumman corp
+11910,NOVL,novell inc
+14623,NVLS-1,novellus systems inc
+117768,NVDA,nvidia corp
+166451,NYX,nyse euronext
+14624,ODP,office depot inc
+2290,OMX,officemax inc
+4066,OMC,omnicom group
+12142,ORCL,oracle corp
+8253,PCAR,paccar inc
+8304,PLL-1,pall corp
+8358,PH,parker-hannifin corp
+25880,PDCO,patterson cos inc
+8402,PAYX,paychex inc
+8446,JCP,penney (j c) co
+8470,PGL-1,peoples energy corp
+25944,PSFT-,peoplesoft inc
+8694,POM,pepco holdings inc
+119417,PBG,pepsi bottling group inc
+8479,PEP,pepsico inc
+4145,PKI,perkinelmer inc
+8530,PFE,pfizer inc
+8264,PCG,pg&e corp
+7536,PHA-1,pharmacia corp
+1075,PNW,pinnacle west capital corp
+8606,PBI,pitney bowes inc
+15709,PCL,plum creek timber co inc
+23943,PMCS,pmc-sierra inc
+8245,PNC,pnc financial svcs group inc
+65554,PWER,power-one inc
+8455,PPL,ppl corp
+8717,PCP,precision castparts corp
+12138,TROW,price (t. rowe) group
+145701,PFG,principal financial grp inc.
+8762,PG,procter & gamble co
+2783,DUK8,progress energy inc
+13341,PGR,progressive corp - ohio
+2731,PVN,providian financial corporation
+143356,PRU,prudential financial inc.
+18699,PTC,ptc inc
+8810,PEG,public service entrp grp inc
+8823,PHM,pultegroup inc
+29791,QLGC,qlogic corp
+24800,QCOM,qualcomm inc
+64166,DGX,quest diagnostics inc
+8873,STR,questar corp
+61489,Q-2,qwest communication intl inc
+64891,RL,ralph lauren corp
+11135,RATL,rational software corp
+9004,RBK,reebok international ltd
+4674,RF,regions financial corp
+120877,RAI,reynolds american inc
+2312,RHI,robert half intl inc
+9203,ROK,rockwell automation
+144066,COL,rockwell collins
+10332,RSHCQ,rs legacy corp
+9299,R,ryder system inc
+7163,SPGI,s&p global inc
+63766,TSG-2,sabre holdings corp  -cl a
+9351,SAF,safeco corp
+9359,SWY,safeway inc
+61513,SNDK,sandisk corp
+28139,SANM,sanmina corp
+17130,STD2,santander holdings usa inc
+9459,SGP,schering-plough
+13988,SCHW,schwab (charles) corp
+9483,SFA-1,scientific-atlanta inc
+6307,SHLDQ,sears holdings corp
+9563,S-1,sears roebuck & co
+8272,SRE,sempra energy
+63180,SEBL,siebel systems inc
+9778,SNA,snap-on inc
+17110,SLR,solectron corp
+9880,SOTR,south trust corp
+9850,SO,southern company
+9882,LUV,southwest airlines
+10984,S,sprint corp
+9372,STJ,st jude medical inc
+9380,SPC-2,st paul cos
+10016,SWK,stanley black & decker inc
+15521,SPLS,staples inc
+25434,SBUX,starbucks corp
+5723,HOT,starwood hotels&resorts wrld
+10035,STT,state street corp
+10115,SYK,stryker corp
+12136,JAVA,sun microsystems inc
+60992,SUNEQ,sunedison inc
+10190,SVU,supervalu inc
+15855,SYMC,symantec corp
+10232,SBL-2,symbol technologies
+13041,SNV,synovus financial corp
+10247,SYY,sysco corp
+140541,TPR,tapestry inc
+3813,TGT,target corp
+177267,TEL,te connectivity ltd
+10277,TE,teco energy inc
+4988,TGNA,tegna inc
+10391,TEK-1,tektronix inc
+10420,TLAB,tellabs inc
+7750,THC,tenet healthcare corp
+178310,TDC,teradata corp
+10453,TER,teradyne inc
+7991,TEX,terex corp
+10499,TXN,texas instruments inc
+10519,TXT,textron inc
+10530,TMO,thermo fisher scientific inc
+10540,TNB,thomas & betts corp
+13646,TIF,tiffany & co
+25056,TWX,time warner inc
+11672,TJX,tjx cos inc (the)
+10614,TMK,torch mark corp
+62689,TRV,travellers cos. inc.
+10726,TRCO,tribune media co
+62897,TUP,tupperware brands corp
+12886,TFCFA,twenty-first century fox inc
+10787,TYC,tyco international plc
+10793,TSN,tyson foods inc  -cl a
+4723,USB,u s bancorp
+10867,UNP,union pacific corp
+10868,UPC-,union planters corp
+2504,UIS,unisys corp
+10920,UPS,united parcel service inc
+10983,UTX,united technologies corp
+10903,UNH,unitedhealth group inc
+12726,UNM,unum group
+10974,UST-1,ust inc
+11115,VAR,varian medical systems inc
+66368,VRSN,verisign inc
+29356,VRTS-1,veritas software corp
+2136,VZ,verizon communications inc
+11060,VFC,vf corp
+165675,VIAB,viacom inc
+29241,VIAV,viavi solutions inc
+136648,VC,visteon corp
+4739,WB-3,wachovia corp
+11264,WBA,walgreens boots alliance inc
+11259,WMT,walmart inc
+16243,WAMUQ,washington mutual inc.
+14477,WM,waste management inc
+61574,WAT,waters corp
+27766,WLP-1,wellpoint health netwrks inc
+8007,WFC,wellsfargo & co.
+11366,WEN-2,wendy's international inc
+175263,WU,western union co
+11465,WHR,whirlpool corp
+24893,WFM,whole foods market inc
+174490,WINMQ,windstream holdings inc
+11535,WINN,winn-dixie stores inc
+11609,WWY,wrigley (wm) jr co
+1478,WYE,wyeth
+174729,WYND,wyndham destinations inc
+7977,XEL,xcel
+11636,XRX,xerox corp
+22325,XLNX,xilinx inc
+24318,XL,xl group ltd
+65417,YUM,yum brands inc
+144559,ZBH,zimmer biomet holdings inc
+11687,ZION,zions bancorporation na
+13714,CBS,cbs corp
+140033,GEN-3,genon energy inc
+1209,APD,AIR PRODUCTS & CHEMICALS INC
+1356,AA-3,ALCOA INC
+10405,ATI,ALLEGHENY TECHNOLOGIES INC
+1794,ASH,ASHLAND GLOBAL HOLDINGS INC
+1913,AVY,AVERY DENNISON CORP
+1988,BLL,BALL CORP
+2154,BMS,BEMIS CO INC
+4087,DD-2,DU PONT (E I) DE NEMOURS
+29392,EMN,EASTMAN CHEMICAL CO
+4213,ECL,ECOLAB INC
+4371,EC-2,ENGELHARD CORP
+14590,FCX,FREEPORT-MCMORAN INC
+5134,GP-1,GEORGIA-PACIFIC CORP
+5306,GLK-1,GREAT LAKES CHEMICAL CORP
+5589,HPC,HERCULES INC
+6078,IFF,INTL FLAVORS & FRAGRANCES
+6104,IP,INTL PAPER CO
+25124,LIN,LINDE PLC
+6821,LPX,LOUISIANA-PACIFIC CORP
+11446,MWV,MEADWESTVACO CORP
+140760,MON,MONSANTO CO
+7881,NEM,NEWMONT GOLDCORP CORP
+8030,NUE,NUCOR CORP
+125533,PTV,PACTIV CORP
+8536,PD-1,PHELPS DODGE CORP
+8247,PPG,PPG INDUSTRIES INC
+9217,ROH,ROHM AND HAAS CO
+9555,SEE,SEALED AIR CORP
+9667,SHW,SHERWIN-WILLIAMS CO
+9699,SIAL,SIGMA-ALDRICH CORP
+10426,TIN,TEMPLE-INLAND INC
+62984,TIE,Titanium Metals Corp
+23978,X,UNITED STATES STEEL CORP
+11228,VMC,VULCAN MATERIALS CO
+11600,WOR,WORTHINGTON INDUSTRIES
+11923,APC,ANADARKO PETROLEUM CORP
+10466,ANDV,ANDEAVOR
+1678,APA,APACHE CORP
+1976,BHI,BAKER HUGHES INC
+22794,BJS-1,BJ SERVICES CO
+15084,BR-2,BURLINGTON RESOURCES INC
+27786,CHK,CHESAPEAKE ENERGY CORP
+2991,CVX,CHEVRON CORP
+120093,CNX,CNX RESOURCES CORPORATION
+8549,COP,CONOCOPHILLIPS
+14934,DVN,DEVON ENERGY CORP
+4242,EP,EL PASO CORP
+2270,ESV,ENSCO ROWAN PLC
+16478,EOG,EOG RESOURCES INC
+4503,XOM,EXXON MOBIL CORP
+5439,HAL,HALLIBURTON CO
+1380,HES,HESS CORP
+6403,KMG-1,KERR-MCGEE CORP
+6310,KMI,KINDER MORGAN INC
+7017,MRO,MARATHON OIL CORP
+7152,MDR,MCDERMOTT INTL INC
+7620,MUR,MURPHY OIL CORP
+1661,NBR,NABORS INDUSTRIES LTD
+63892,NOV,NATIONAL OILWELL VARCO INC
+11925,NE,NOBLE CORP PLC
+7912,NBL,NOBLE ENERGY INC
+8068,OXY,OCCIDENTAL PETROLEUM CORP
+142460,BTU,PEABODY ENERGY CORP
+6788,RRC,RANGE RESOURCES CORP
+9258,RDC,ROWAN COMPANIES PLC
+9465,SLB,SCHLUMBERGER LTD
+9772,SII,SMITH INTERNATIONAL INC
+176282,SE-7,SPECTRA ENERGY CORP
+10156,SUN-1,SUNOCO INC
+28338,RIG,TRANSOCEAN LTD
+11038,UCL,UNOCAL CORP
+15247,VLO,VALERO ENERGY CORP
+4367,WFTIF,WEATHERFORD INTL PLC
+11506,WMB,WILLIAMS COS INC
+28256,XTO,XTO ENERGY INC
+105365,AMT,AMERICAN TOWER CORP
+30490,AIV,APARTMENT INVST & MGMT CO
+29875,AVB,AVALONBAY COMMUNITIES INC
+64925,BXP,BOSTON PROPERTIES INC
+260774,CBRE,CBRE GROUP INC
+28733,EQR,EQUITY RESIDENTIAL
+28119,GGP,GGP INC
+7063,HST,HOST HOTELS & RESORTS INC
+24731,KIM,KIMCO REALTY CORP
+29984,PLD,PROLOGIS INC
+10096,PSA,PUBLIC STORAGE
+174022,RLGY,REALOGY HOLDINGS CORP
+29389,SPG,SIMON PROPERTY GROUP INC
+27780,SITC,SITE CENTERS CORP
+11220,VNO,VORNADO REALTY TRUST
+11456,WY,WEYERHAEUSER CO

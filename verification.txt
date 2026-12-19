@@ -1,0 +1,3 @@
+Primary run: python run.py --out results --seeds 11 22 33 (defaults: 12 epochs, all scenarios and horizons)
+Diagnostic: python oracle.py
+Smoke test: 276 labeled snapshots, 5926 node rows, all 10 models completed, one seed, 2 epochs; synthetic fixture only.

@@ -1,0 +1,597 @@
+firm_id,ticker,status,months,first,last
+7435,MMM,candidate match,418,1992-02-29,2026-11-30
+1078,ABT,candidate match,418,1992-02-29,2026-11-30
+63643,ANF,candidate match,361,1996-11-30,2026-11-30
+1013,ADCT,candidate match,77,2020-07-31,2026-11-30
+12540,ADBE,candidate match,418,1992-02-29,2026-11-30
+1161,AMD,candidate match,418,1992-02-29,2026-11-30
+24216,AES,no usable data,0,,
+1177,AET,no usable data,0,,
+30697,ACS,no usable data,0,,
+1449,AFL,candidate match,418,1992-02-29,2026-11-30
+126554,A,candidate match,323,2000-01-31,2026-11-30
+125595,AKAM,candidate match,324,1999-12-31,2026-11-30
+1239,ACV-1,no usable data,0,,
+1240,ABS-1,no usable data,0,,
+28349,ALL,candidate match,401,1993-07-31,2026-11-30
+1279,AYE,no usable data,0,,
+15708,AGN-2,no usable data,0,,
+27845,AGN,no usable data,0,,
+22140,AW,no usable data,0,,
+1318,AT-2,no usable data,0,,
+160329,GOOGL,candidate match,266,2004-10-31,2026-11-30
+62634,AABA,no usable data,0,,
+14324,ALTR-1,no usable data,0,,
+8543,MO,candidate match,418,1992-02-29,2026-11-30
+64768,AMZN,candidate match,354,1997-06-30,2026-11-30
+24287,AMBC,no usable data,0,,
+10860,AEE,candidate match,346,1998-02-28,2026-11-30
+1045,AAL,candidate match,253,2005-11-30,2026-11-30
+65345,ACAS,no usable data,0,,
+1440,AEP,candidate match,418,1992-02-29,2026-11-30
+1447,AXP,candidate match,418,1992-02-29,2026-11-30
+1468,AM-1,no usable data,0,,
+1487,AIG,candidate match,418,1992-02-29,2026-11-30
+14565,APCC-,no usable data,0,,
+164708,AMP,candidate match,254,2005-10-31,2026-11-30
+31673,ABC,no usable data,0,,
+1602,AMGN,candidate match,418,1992-02-29,2026-11-30
+1619,ASO-1,no usable data,0,,
+1632,ADI,candidate match,418,1992-02-29,2026-11-30
+1651,ANDW,no usable data,0,,
+1663,BUD-2,no usable data,0,,
+3221,AON,candidate match,418,1992-02-29,2026-11-30
+31122,APOL,no usable data,0,,
+1690,AAPL,candidate match,418,1992-02-29,2026-11-30
+8488,ABI-3,no usable data,0,,
+1704,AMAT,candidate match,418,1992-02-29,2026-11-30
+65904,AMCC,no usable data,0,,
+118122,APTV,candidate match,179,2012-01-31,2026-11-30
+1722,ADM,candidate match,418,1992-02-29,2026-11-30
+8787,ASN,no usable data,0,,
+157057,AIZ,candidate match,273,2004-03-31,2026-11-30
+1581,T-2,no usable data,0,,
+9899,T,candidate match,418,1992-02-29,2026-11-30
+134845,AWE-2,no usable data,0,,
+1878,ADSK,candidate match,418,1992-02-29,2026-11-30
+1891,ADP,candidate match,418,1992-02-29,2026-11-30
+9063,AN,candidate match,418,1992-02-29,2026-11-30
+23809,AZO,candidate match,418,1992-02-29,2026-11-30
+3278,CAR,candidate match,418,1992-02-29,2026-11-30
+1920,AVP,no usable data,0,,
+7647,BAC,candidate match,418,1992-02-29,2026-11-30
+2019,BK,no usable data,0,,
+1998,ONE-1,no usable data,0,,
+2044,BCR,no usable data,0,,
+13365,BRL,no usable data,0,,
+2086,BAX,candidate match,418,1992-02-29,2026-11-30
+11856,BBT,candidate match,316,2000-08-31,2026-11-30
+1408,BEAM,candidate match,81,2020-03-31,2026-11-30
+11818,BSC-1,no usable data,0,,
+2111,BDX,candidate match,418,1992-02-29,2026-11-30
+2146,BLS,no usable data,0,,
+2184,BBY,candidate match,418,1992-02-29,2026-11-30
+12123,BIG,no usable data,0,,
+2226,BGEN,no usable data,0,,
+2255,BDK,no usable data,0,,
+2269,HRB,candidate match,418,1992-02-29,2026-11-30
+14650,BMC,no usable data,0,,
+2285,BA,candidate match,418,1992-02-29,2026-11-30
+25279,BSX,candidate match,413,1992-07-31,2026-11-30
+2403,BMY,candidate match,418,1992-02-29,2026-11-30
+66708,BRCM,no usable data,0,,
+2435,BF-B,candidate match,418,1992-02-29,2026-11-30
+2444,BC,candidate match,418,1992-02-29,2026-11-30
+2490,BRK3,no usable data,0,,
+65609,CHRW,candidate match,349,1997-11-30,2026-11-30
+3310,CA,no usable data,0,,
+20423,CZR,candidate match,145,2014-11-30,2026-11-30
+2663,CPB,candidate match,418,1992-02-29,2026-11-30
+30990,COF,candidate match,384,1994-12-31,2026-11-30
+2751,CAH,candidate match,418,1992-02-29,2026-11-30
+31549,CMX-1,no usable data,0,,
+13498,CCL,candidate match,418,1992-02-29,2026-11-30
+2817,CAT,candidate match,418,1992-02-29,2026-11-30
+13599,CELG,no usable data,0,,
+5742,CNP,candidate match,418,1992-02-29,2026-11-30
+2845,CTX-2,no usable data,0,,
+2884,CTL,no usable data,0,,
+16751,CF-6,no usable data,0,,
+3011,CHIR-1,no usable data,0,,
+3024,CB-1,no usable data,0,,
+28034,CB,candidate match,403,1993-05-31,2026-11-30
+64356,CIEN,candidate match,357,1997-03-31,2026-11-30
+2547,CI,candidate match,418,1992-02-29,2026-11-30
+14824,CINF,candidate match,418,1992-02-29,2026-11-30
+30865,DUK6,no usable data,0,,
+3062,CTAS,candidate match,418,1992-02-29,2026-11-30
+3054,CCTYQ,no usable data,0,,
+20779,CSCO,candidate match,418,1992-02-29,2026-11-30
+149738,CIT,no usable data,0,,
+61676,CTXS,no usable data,0,,
+3243,C,candidate match,418,1992-02-29,2026-11-30
+3121,CLX,candidate match,418,1992-02-29,2026-11-30
+149070,CME,candidate match,287,2003-01-31,2026-11-30
+3439,CMS,candidate match,418,1992-02-29,2026-11-30
+3144,KO,candidate match,418,1992-02-29,2026-11-30
+12756,CCEP,candidate match,418,1992-02-29,2026-11-30
+111864,CTSH,candidate match,340,1998-08-31,2026-11-30
+3170,CL,candidate match,418,1992-02-29,2026-11-30
+3226,CMCSA,candidate match,418,1992-02-29,2026-11-30
+3231,CMA,no usable data,0,,
+16784,CBH-1,no usable data,0,,
+26011,CPWR-1,no usable data,0,,
+12884,CMVT,no usable data,0,,
+3362,CAG,candidate match,418,1992-02-29,2026-11-30
+3373,CE-2,no usable data,0,,
+3413,ED,candidate match,418,1992-02-29,2026-11-30
+2710,STZ,candidate match,416,1992-04-30,2026-11-30
+1995,CEG,candidate match,57,2022-03-31,2026-11-30
+113419,CVG,no usable data,0,,
+3497,CBE,no usable data,0,,
+3502,CTB,no usable data,0,,
+3532,GLW,candidate match,418,1992-02-29,2026-11-30
+29028,COST,candidate match,418,1992-02-29,2026-11-30
+3555,CFC-3,no usable data,0,,
+23877,CVH,no usable data,0,,
+177264,COV,no usable data,0,,
+3580,CR,candidate match,43,2023-05-31,2026-11-30
+2574,CSX,candidate match,418,1992-02-29,2026-11-30
+3650,CMI,candidate match,418,1992-02-29,2026-11-30
+7241,CVS,candidate match,418,1992-02-29,2026-11-30
+25340,DHI,candidate match,413,1992-07-31,2026-11-30
+3734,DAN,candidate match,226,2008-02-29,2026-11-30
+3735,DHR,candidate match,418,1992-02-29,2026-11-30
+31846,DRI,candidate match,378,1995-06-30,2026-11-30
+62655,DF,no usable data,0,,
+3835,DE,candidate match,418,1992-02-29,2026-11-30
+14489,DELL,candidate match,123,2016-09-30,2026-11-30
+3851,DAL,candidate match,234,2007-06-30,2026-11-30
+3863,DLX,candidate match,418,1992-02-29,2026-11-30
+3964,DDS,candidate match,418,1992-02-29,2026-11-30
+12206,DTV-2,no usable data,0,,
+177376,DFS,no usable data,0,,
+3980,DIS,candidate match,418,1992-02-29,2026-11-30
+4016,DG,candidate match,204,2009-12-31,2026-11-30
+4029,D,candidate match,418,1992-02-29,2026-11-30
+4040,RRD,no usable data,0,,
+4058,DOV,candidate match,418,1992-02-29,2026-11-30
+4062,DJ,no usable data,0,,
+3897,DTE,candidate match,418,1992-02-29,2026-11-30
+4093,DUK,candidate match,418,1992-02-29,2026-11-30
+3336,DXC,candidate match,418,1992-02-29,2026-11-30
+25495,DYN,candidate match,74,2020-10-31,2026-11-30
+63501,ETFC,no usable data,0,,
+4194,KODK,candidate match,157,2013-11-30,2026-11-30
+4199,ETN,candidate match,418,1992-02-29,2026-11-30
+114524,EBAY,candidate match,337,1998-11-30,2026-11-30
+9846,EIX,candidate match,418,1992-02-29,2026-11-30
+16721,EA,no usable data,0,,
+5074,EDS-,no usable data,0,,
+174130,EQ-2,no usable data,0,,
+12053,EMC,candidate match,42,2023-06-30,2026-11-30
+4321,EMR,candidate match,418,1992-02-29,2026-11-30
+12589,EHC,candidate match,418,1992-02-29,2026-11-30
+7366,ETR,candidate match,418,1992-02-29,2026-11-30
+4423,EFX,candidate match,418,1992-02-29,2026-11-30
+65048,EOP,no usable data,0,,
+14535,SSP,candidate match,418,1992-02-29,2026-11-30
+8539,EXC,candidate match,418,1992-02-29,2026-11-30
+126296,EXPE,candidate match,255,2005-09-30,2026-11-30
+4494,EXPD,candidate match,418,1992-02-29,2026-11-30
+25356,ESRX,no usable data,0,,
+4560,FDO,no usable data,0,,
+15208,FMCC,candidate match,418,1992-02-29,2026-11-30
+4601,FNMA,candidate match,418,1992-02-29,2026-11-30
+66731,FII,no usable data,0,,
+4598,FDX,candidate match,418,1992-02-29,2026-11-30
+165993,FIS,candidate match,304,2001-08-31,2026-11-30
+4640,FITB,candidate match,418,1992-02-29,2026-11-30
+25157,FDC,no usable data,0,,
+4737,FHN,candidate match,418,1992-02-29,2026-11-30
+8099,FE,candidate match,348,1997-12-31,2026-11-30
+12635,FISV,candidate match,418,1992-02-29,2026-11-30
+13204,FSH-2,no usable data,0,,
+4764,FBF,no usable data,0,,
+4818,FLR,candidate match,311,2001-01-31,2026-11-30
+4839,F,candidate match,418,1992-02-29,2026-11-30
+4843,FRX,no usable data,0,,
+4885,BEN,candidate match,418,1992-02-29,2026-11-30
+157858,BX1,no usable data,0,,
+135484,FTR,no usable data,0,,
+145049,GME,candidate match,297,2002-03-31,2026-11-30
+4990,GPS,no usable data,0,,
+29345,GTW,no usable data,0,,
+5046,GD,candidate match,418,1992-02-29,2026-11-30
+5047,GE,candidate match,418,1992-02-29,2026-11-30
+5071,GIS,candidate match,418,1992-02-29,2026-11-30
+5073,GM,candidate match,191,2011-01-31,2026-11-30
+5125,GPC,candidate match,418,1992-02-29,2026-11-30
+158354,GNW,candidate match,269,2004-07-31,2026-11-30
+12233,GENZ,candidate match,225,2008-03-31,2026-11-30
+24856,GILD,candidate match,417,1992-03-31,2026-11-30
+5169,G-1,no usable data,0,,
+5216,GDW,no usable data,0,,
+114628,GS,candidate match,330,1999-06-30,2026-11-30
+5229,GR,no usable data,0,,
+5234,GT,candidate match,418,1992-02-29,2026-11-30
+11300,GHC,candidate match,418,1992-02-29,2026-11-30
+5256,GWW,candidate match,418,1992-02-29,2026-11-30
+31166,GDT,candidate match,9,2026-03-31,2026-11-30
+128659,JHF,no usable data,0,,
+12389,HOG,candidate match,418,1992-02-29,2026-11-30
+12788,HAR,no usable data,0,,
+61739,HIG,candidate match,371,1996-01-31,2026-11-30
+5518,HAS,candidate match,418,1992-02-29,2026-11-30
+22260,HCA,candidate match,188,2011-04-30,2026-11-30
+12338,HMA,no usable data,0,,
+5597,HSY,candidate match,418,1992-02-29,2026-11-30
+9411,HSH,no usable data,0,,
+5643,HLT,candidate match,155,2014-01-31,2026-11-30
+5680,HD,candidate match,418,1992-02-29,2026-11-30
+1300,HON,candidate match,418,1992-02-29,2026-11-30
+160255,HSP,no usable data,0,,
+5606,HPQ,candidate match,418,1992-02-29,2026-11-30
+5735,HBC1,no usable data,0,,
+122015,HCBK,no usable data,0,,
+27914,HUM,candidate match,418,1992-02-29,2026-11-30
+5786,HBAN,candidate match,418,1992-02-29,2026-11-30
+26061,IAC,no usable data,0,,
+3105,IHTM,no usable data,0,,
+5878,ITW,candidate match,418,1992-02-29,2026-11-30
+63800,IMS,no usable data,0,,
+5959,IR,candidate match,114,2017-06-30,2026-11-30
+11555,WEC3,no usable data,0,,
+6008,INTC,candidate match,418,1992-02-29,2026-11-30
+163610,ICE,candidate match,252,2005-12-31,2026-11-30
+6136,IPG,no usable data,0,,
+6066,IBM,candidate match,418,1992-02-29,2026-11-30
+6097,IGT-1,no usable data,0,,
+27928,INTU,candidate match,404,1993-04-30,2026-11-30
+5860,ITT,candidate match,371,1996-01-31,2026-11-30
+28195,JBL,candidate match,402,1993-06-30,2026-11-30
+6216,JEC,no usable data,0,,
+137232,JNS,no usable data,0,,
+6682,JEF,candidate match,418,1992-02-29,2026-11-30
+6241,JP-1,no usable data,0,,
+6266,JNJ,candidate match,418,1992-02-29,2026-11-30
+6268,JCI,candidate match,418,1992-02-29,2026-11-30
+24032,JNY,no usable data,0,,
+2968,JPM,candidate match,418,1992-02-29,2026-11-30
+121718,JNPR,no usable data,0,,
+6768,KATE,no usable data,0,,
+12689,KBH,candidate match,418,1992-02-29,2026-11-30
+6375,K,no usable data,0,,
+9783,KEY,candidate match,418,1992-02-29,2026-11-30
+6799,KSE,no usable data,0,,
+6435,KMB,candidate match,418,1992-02-29,2026-11-30
+112033,KG,candidate match,222,2008-06-30,2026-11-30
+6304,KLAC,candidate match,418,1992-02-29,2026-11-30
+6475,KRI,no usable data,0,,
+25283,KSS,candidate match,413,1992-07-31,2026-11-30
+5568,KHC,candidate match,136,2015-08-31,2026-11-30
+6502,KR,candidate match,418,1992-02-29,2026-11-30
+6733,LB,candidate match,28,2024-08-31,2026-11-30
+110685,LLL,no usable data,0,,
+14960,LH,candidate match,418,1992-02-29,2026-11-30
+61567,EL,candidate match,371,1996-01-31,2026-11-30
+6653,LM,no usable data,0,,
+6649,LEG,no usable data,0,,
+30128,LEHMQ,no usable data,0,,
+6669,LEN,candidate match,418,1992-02-29,2026-11-30
+61552,LXK,no usable data,0,,
+6730,LLY,candidate match,418,1992-02-29,2026-11-30
+6742,LNC,candidate match,418,1992-02-29,2026-11-30
+12216,LLTC,no usable data,0,,
+6774,LMT,candidate match,418,1992-02-29,2026-11-30
+6781,L,candidate match,418,1992-02-29,2026-11-30
+6829,LOW,candidate match,418,1992-02-29,2026-11-30
+6529,LSI-1,no usable data,0,,
+62599,LU,candidate match,72,2020-12-31,2026-11-30
+4699,MTB,candidate match,418,1992-02-29,2026-11-30
+4611,M,candidate match,417,1992-03-31,2026-11-30
+6994,MTW,candidate match,418,1992-02-29,2026-11-30
+24607,HCR-1,no usable data,0,,
+28930,MAR,candidate match,343,1998-05-31,2026-11-30
+7065,MMC,no usable data,0,,
+7067,MI-1,no usable data,0,,
+7085,MAS,candidate match,418,1992-02-29,2026-11-30
+7116,MAT,candidate match,418,1992-02-29,2026-11-30
+14256,MXIM,no usable data,0,,
+7127,MAY-2,no usable data,0,,
+7139,MYG-1,no usable data,0,,
+13561,MBI,candidate match,418,1992-02-29,2026-11-30
+23592,KRB,no usable data,0,,
+7146,MKC,candidate match,418,1992-02-29,2026-11-30
+7154,MCD,candidate match,418,1992-02-29,2026-11-30
+7171,MCK,candidate match,384,1994-12-31,2026-11-30
+7186,MHS,no usable data,0,,
+24008,MEDI,candidate match,47,2023-01-31,2026-11-30
+7228,MDT,candidate match,418,1992-02-29,2026-11-30
+7238,MEL-3,no usable data,0,,
+7257,MRK,candidate match,418,1992-02-29,2026-11-30
+29095,MERQ,no usable data,0,,
+7260,MDP,no usable data,0,,
+7267,BAC2,no usable data,0,,
+133768,MET,candidate match,319,2000-05-31,2026-11-30
+24379,MTG,candidate match,418,1992-02-29,2026-11-30
+27965,MCHP,candidate match,403,1993-05-31,2026-11-30
+7343,MU,candidate match,418,1992-02-29,2026-11-30
+12141,MSFT,candidate match,418,1992-02-29,2026-11-30
+7409,MIL-2,no usable data,0,,
+7506,MOLX,no usable data,0,,
+3505,TAP,candidate match,418,1992-02-29,2026-11-30
+142953,MDLZ,candidate match,305,2001-07-31,2026-11-30
+64156,MWW,no usable data,0,,
+139665,MCO,candidate match,384,1994-12-31,2026-11-30
+12124,MS,candidate match,404,1993-04-30,2026-11-30
+7585,MSI,candidate match,418,1992-02-29,2026-11-30
+7637,MYL,no usable data,0,,
+7711,NCC,no usable data,0,,
+7772,NSM-2,no usable data,0,,
+10121,NAVI,candidate match,150,2014-06-30,2026-11-30
+6081,NAV,no usable data,0,,
+7648,NCR,no usable data,0,,
+61591,NTAP,candidate match,371,1996-01-31,2026-11-30
+7866,NYT,candidate match,418,1992-02-29,2026-11-30
+7875,NWL,candidate match,418,1992-02-29,2026-11-30
+24870,NXTL,no usable data,0,,
+4517,NEE,candidate match,418,1992-02-29,2026-11-30
+7904,GAS-2,no usable data,0,,
+7906,NKE,candidate match,418,1992-02-29,2026-11-30
+7974,NI,candidate match,418,1992-02-29,2026-11-30
+7922,JWN,no usable data,0,,
+7923,NSC,candidate match,418,1992-02-29,2026-11-30
+15202,NFB,no usable data,0,,
+7982,NTRS,candidate match,418,1992-02-29,2026-11-30
+7985,NOC,candidate match,418,1992-02-29,2026-11-30
+11910,NOVL,no usable data,0,,
+14623,NVLS-1,no usable data,0,,
+117768,NVDA,candidate match,333,1999-03-31,2026-11-30
+166451,NYX,no usable data,0,,
+14624,ODP,no usable data,0,,
+2290,OMX,no usable data,0,,
+4066,OMC,candidate match,418,1992-02-29,2026-11-30
+12142,ORCL,candidate match,418,1992-02-29,2026-11-30
+8253,PCAR,candidate match,418,1992-02-29,2026-11-30
+8304,PLL-1,no usable data,0,,
+8358,PH,candidate match,418,1992-02-29,2026-11-30
+25880,PDCO,no usable data,0,,
+8402,PAYX,candidate match,418,1992-02-29,2026-11-30
+8446,JCP,no usable data,0,,
+8470,PGL-1,no usable data,0,,
+25944,PSFT-,no usable data,0,,
+8694,POM,candidate match,13,2025-11-30,2026-11-30
+119417,PBG,no usable data,0,,
+8479,PEP,candidate match,418,1992-02-29,2026-11-30
+4145,PKI,no usable data,0,,
+8530,PFE,candidate match,418,1992-02-29,2026-11-30
+8264,PCG,candidate match,418,1992-02-29,2026-11-30
+7536,PHA-1,no usable data,0,,
+1075,PNW,candidate match,418,1992-02-29,2026-11-30
+8606,PBI,candidate match,418,1992-02-29,2026-11-30
+15709,PCL,candidate match,15,2025-09-30,2026-11-30
+23943,PMCS,no usable data,0,,
+8245,PNC,candidate match,418,1992-02-29,2026-11-30
+65554,PWER,candidate match,35,2024-01-31,2026-11-30
+8455,PPL,candidate match,418,1992-02-29,2026-11-30
+8717,PCP,no usable data,0,,
+12138,TROW,candidate match,418,1992-02-29,2026-11-30
+145701,PFG,candidate match,300,2001-12-31,2026-11-30
+8762,PG,candidate match,418,1992-02-29,2026-11-30
+2783,DUK8,no usable data,0,,
+13341,PGR,candidate match,418,1992-02-29,2026-11-30
+2731,PVN,no usable data,0,,
+143356,PRU,candidate match,299,2002-01-31,2026-11-30
+18699,PTC,candidate match,418,1992-02-29,2026-11-30
+8810,PEG,candidate match,418,1992-02-29,2026-11-30
+8823,PHM,candidate match,418,1992-02-29,2026-11-30
+29791,QLGC,no usable data,0,,
+24800,QCOM,candidate match,418,1992-02-29,2026-11-30
+64166,DGX,candidate match,359,1997-01-31,2026-11-30
+8873,STR,no usable data,0,,
+61489,Q-2,no usable data,0,,
+64891,RL,candidate match,353,1997-07-31,2026-11-30
+11135,RATL,no usable data,0,,
+9004,RBK,no usable data,0,,
+4674,RF,candidate match,418,1992-02-29,2026-11-30
+120877,RAI,no usable data,0,,
+2312,RHI,candidate match,418,1992-02-29,2026-11-30
+9203,ROK,candidate match,418,1992-02-29,2026-11-30
+144066,COL,no usable data,0,,
+10332,RSHCQ,no usable data,0,,
+9299,R,candidate match,418,1992-02-29,2026-11-30
+7163,SPGI,candidate match,418,1992-02-29,2026-11-30
+63766,TSG-2,no usable data,0,,
+9351,SAF,no usable data,0,,
+9359,SWY,no usable data,0,,
+61513,SNDK,candidate match,21,2025-03-31,2026-11-30
+28139,SANM,candidate match,403,1993-05-31,2026-11-30
+17130,STD2,no usable data,0,,
+9459,SGP,candidate match,9,2026-03-31,2026-11-30
+13988,SCHW,candidate match,418,1992-02-29,2026-11-30
+9483,SFA-1,no usable data,0,,
+6307,SHLDQ,no usable data,0,,
+9563,S-1,no usable data,0,,
+8272,SRE,candidate match,340,1998-08-31,2026-11-30
+63180,SEBL,no usable data,0,,
+9778,SNA,candidate match,418,1992-02-29,2026-11-30
+17110,SLR,no usable data,0,,
+9880,SOTR,no usable data,0,,
+9850,SO,candidate match,418,1992-02-29,2026-11-30
+9882,LUV,candidate match,418,1992-02-29,2026-11-30
+10984,S,candidate match,64,2021-08-31,2026-11-30
+9372,STJ,no usable data,0,,
+9380,SPC-2,no usable data,0,,
+10016,SWK,candidate match,418,1992-02-29,2026-11-30
+15521,SPLS,candidate match,10,2026-02-28,2026-11-30
+25434,SBUX,candidate match,412,1992-08-31,2026-11-30
+5723,HOT,no usable data,0,,
+10035,STT,candidate match,418,1992-02-29,2026-11-30
+10115,SYK,candidate match,418,1992-02-29,2026-11-30
+12136,JAVA,candidate match,61,2021-11-30,2026-11-30
+60992,SUNEQ,no usable data,0,,
+10190,SVU,no usable data,0,,
+15855,SYMC,no usable data,0,,
+10232,SBL-2,no usable data,0,,
+13041,SNV,no usable data,0,,
+10247,SYY,candidate match,418,1992-02-29,2026-11-30
+140541,TPR,candidate match,313,2000-11-30,2026-11-30
+3813,TGT,candidate match,418,1992-02-29,2026-11-30
+177267,TEL,candidate match,233,2007-07-31,2026-11-30
+10277,TE,candidate match,82,2020-02-29,2026-11-30
+4988,TGNA,no usable data,0,,
+10391,TEK-1,no usable data,0,,
+10420,TLAB,no usable data,0,,
+7750,THC,candidate match,418,1992-02-29,2026-11-30
+178310,TDC,candidate match,229,2007-11-30,2026-11-30
+10453,TER,candidate match,418,1992-02-29,2026-11-30
+7991,TEX,candidate match,418,1992-02-29,2026-11-30
+10499,TXN,candidate match,418,1992-02-29,2026-11-30
+10519,TXT,candidate match,418,1992-02-29,2026-11-30
+10530,TMO,candidate match,418,1992-02-29,2026-11-30
+10540,TNB,no usable data,0,,
+13646,TIF,no usable data,0,,
+25056,TWX,no usable data,0,,
+11672,TJX,candidate match,418,1992-02-29,2026-11-30
+10614,TMK,no usable data,0,,
+62689,TRV,candidate match,418,1992-02-29,2026-11-30
+10726,TRCO,no usable data,0,,
+62897,TUP,no usable data,0,,
+12886,TFCFA,no usable data,0,,
+10787,TYC,no usable data,0,,
+10793,TSN,candidate match,418,1992-02-29,2026-11-30
+4723,USB,candidate match,418,1992-02-29,2026-11-30
+10867,UNP,candidate match,418,1992-02-29,2026-11-30
+10868,UPC-,no usable data,0,,
+2504,UIS,candidate match,418,1992-02-29,2026-11-30
+10920,UPS,candidate match,324,1999-12-31,2026-11-30
+10983,UTX,no usable data,0,,
+10903,UNH,candidate match,418,1992-02-29,2026-11-30
+12726,UNM,candidate match,418,1992-02-29,2026-11-30
+10974,UST-1,no usable data,0,,
+11115,VAR,no usable data,0,,
+66368,VRSN,candidate match,345,1998-03-31,2026-11-30
+29356,VRTS-1,no usable data,0,,
+2136,VZ,candidate match,418,1992-02-29,2026-11-30
+11060,VFC,candidate match,418,1992-02-29,2026-11-30
+165675,VIAB,no usable data,0,,
+29241,VIAV,candidate match,395,1994-01-31,2026-11-30
+136648,VC,candidate match,193,2010-11-30,2026-11-30
+4739,WB-3,no usable data,0,,
+11264,WBA,no usable data,0,,
+11259,WMT,candidate match,418,1992-02-29,2026-11-30
+16243,WAMUQ,no usable data,0,,
+14477,WM,candidate match,418,1992-02-29,2026-11-30
+61574,WAT,candidate match,371,1996-01-31,2026-11-30
+27766,WLP-1,no usable data,0,,
+8007,WFC,candidate match,418,1992-02-29,2026-11-30
+11366,WEN-2,no usable data,0,,
+175263,WU,candidate match,241,2006-11-30,2026-11-30
+11465,WHR,candidate match,418,1992-02-29,2026-11-30
+24893,WFM,no usable data,0,,
+174490,WINMQ,no usable data,0,,
+11535,WINN,candidate match,57,2022-03-31,2026-11-30
+11609,WWY,no usable data,0,,
+1478,WYE,no usable data,0,,
+174729,WYND,no usable data,0,,
+7977,XEL,candidate match,418,1992-02-29,2026-11-30
+11636,XRX,candidate match,418,1992-02-29,2026-11-30
+22325,XLNX,no usable data,0,,
+24318,XL,no usable data,0,,
+65417,YUM,candidate match,350,1997-10-31,2026-11-30
+144559,ZBH,candidate match,303,2001-09-30,2026-11-30
+11687,ZION,candidate match,418,1992-02-29,2026-11-30
+13714,CBS,no usable data,0,,
+140033,GEN-3,no usable data,0,,
+1209,APD,candidate match,418,1992-02-29,2026-11-30
+1356,AA-3,no usable data,0,,
+10405,ATI,candidate match,323,2000-01-31,2026-11-30
+1794,ASH,candidate match,418,1992-02-29,2026-11-30
+1913,AVY,candidate match,418,1992-02-29,2026-11-30
+1988,BLL,no usable data,0,,
+2154,BMS,no usable data,0,,
+4087,DD-2,no usable data,0,,
+29392,EMN,candidate match,395,1994-01-31,2026-11-30
+4213,ECL,candidate match,418,1992-02-29,2026-11-30
+4371,EC-2,no usable data,0,,
+14590,FCX,candidate match,376,1995-08-31,2026-11-30
+5134,GP-1,no usable data,0,,
+5306,GLK-1,no usable data,0,,
+5589,HPC,no usable data,0,,
+6078,IFF,candidate match,418,1992-02-29,2026-11-30
+6104,IP,candidate match,418,1992-02-29,2026-11-30
+25124,LIN,candidate match,413,1992-07-31,2026-11-30
+6821,LPX,candidate match,418,1992-02-29,2026-11-30
+11446,MWV,no usable data,0,,
+140760,MON,no usable data,0,,
+7881,NEM,candidate match,418,1992-02-29,2026-11-30
+8030,NUE,candidate match,418,1992-02-29,2026-11-30
+125533,PTV,no usable data,0,,
+8536,PD-1,no usable data,0,,
+8247,PPG,candidate match,418,1992-02-29,2026-11-30
+9217,ROH,no usable data,0,,
+9555,SEE,no usable data,0,,
+9667,SHW,candidate match,418,1992-02-29,2026-11-30
+9699,SIAL,no usable data,0,,
+10426,TIN,no usable data,0,,
+62984,TIE,no usable data,0,,
+23978,X,no usable data,0,,
+11228,VMC,candidate match,418,1992-02-29,2026-11-30
+11600,WOR,candidate match,418,1992-02-29,2026-11-30
+11923,APC,candidate match,9,2026-03-31,2026-11-30
+10466,ANDV,no usable data,0,,
+1678,APA,candidate match,418,1992-02-29,2026-11-30
+1976,BHI,no usable data,0,,
+22794,BJS-1,no usable data,0,,
+15084,BR-2,no usable data,0,,
+27786,CHK,no usable data,0,,
+2991,CVX,candidate match,418,1992-02-29,2026-11-30
+120093,CNX,candidate match,330,1999-06-30,2026-11-30
+8549,COP,candidate match,418,1992-02-29,2026-11-30
+14934,DVN,candidate match,418,1992-02-29,2026-11-30
+4242,EP,candidate match,324,1999-12-31,2026-11-30
+2270,ESV,no usable data,0,,
+16478,EOG,candidate match,418,1992-02-29,2026-11-30
+4503,XOM,candidate match,418,1992-02-29,2026-11-30
+5439,HAL,candidate match,418,1992-02-29,2026-11-30
+1380,HES,no usable data,0,,
+6403,KMG-1,no usable data,0,,
+6310,KMI,candidate match,189,2011-03-31,2026-11-30
+7017,MRO,no usable data,0,,
+7152,MDR,no usable data,0,,
+7620,MUR,candidate match,418,1992-02-29,2026-11-30
+1661,NBR,candidate match,418,1992-02-29,2026-11-30
+63892,NOV,candidate match,360,1996-12-31,2026-11-30
+11925,NE,candidate match,65,2021-07-31,2026-11-30
+7912,NBL,no usable data,0,,
+8068,OXY,candidate match,418,1992-02-29,2026-11-30
+142460,BTU,candidate match,115,2017-05-31,2026-11-30
+6788,RRC,candidate match,418,1992-02-29,2026-11-30
+9258,RDC,no usable data,0,,
+9465,SLB,candidate match,418,1992-02-29,2026-11-30
+9772,SII,candidate match,200,2010-04-30,2026-11-30
+176282,SE-7,no usable data,0,,
+10156,SUN-1,no usable data,0,,
+28338,RIG,candidate match,401,1993-07-31,2026-11-30
+11038,UCL,candidate match,77,2020-07-31,2026-11-30
+15247,VLO,candidate match,418,1992-02-29,2026-11-30
+4367,WFTIF,no usable data,0,,
+11506,WMB,candidate match,418,1992-02-29,2026-11-30
+28256,XTO,no usable data,0,,
+105365,AMT,candidate match,344,1998-04-30,2026-11-30
+30490,AIV,candidate match,387,1994-09-30,2026-11-30
+29875,AVB,no usable data,0,,
+64925,BXP,candidate match,352,1997-08-31,2026-11-30
+260774,CBRE,candidate match,269,2004-07-31,2026-11-30
+28733,EQR,no usable data,0,,
+28119,GGP,no usable data,0,,
+7063,HST,candidate match,418,1992-02-29,2026-11-30
+24731,KIM,candidate match,418,1992-02-29,2026-11-30
+29984,PLD,candidate match,347,1998-01-31,2026-11-30
+10096,PSA,candidate match,418,1992-02-29,2026-11-30
+174022,RLGY,no usable data,0,,
+29389,SPG,candidate match,395,1994-01-31,2026-11-30
+27780,SITC,candidate match,405,1993-03-31,2026-11-30
+11220,VNO,candidate match,418,1992-02-29,2026-11-30
+11456,WY,candidate match,418,1992-02-29,2026-11-30

@@ -1,0 +1,648 @@
+firm_id,company,ticker,symbol,eligible
+7435,3m co,MMM,MMM,True
+1078,abbott laboratories,ABT,ABT,True
+63643,abercrombie & fitch  -cl a,ANF,ANF,True
+1013,adc telecommunications inc,ADCT,ADCT,True
+12540,adobe inc,ADBE,ADBE,True
+1161,advanced micro devices,AMD,AMD,True
+24216,aes corporation,AES,AES,True
+1177,aetna inc,AET,AET,True
+30697,affiliated computer services,ACS,ACS,True
+1449,aflac inc,AFL,AFL,True
+126554,agilent technologies inc,A,A,True
+125595,akamai technologies inc,AKAM,AKAM,True
+1239,alberto-culver co,ACV.1,ACV-1,True
+1240,albertson's inc,ABS.1,ABS-1,True
+28349,all state corp,ALL,ALL,True
+1279,allegheny energy,AYE,AYE,True
+15708,allergan inc,AGN.2,AGN-2,True
+27845,allergan plc,AGN,AGN,True
+22140,allied waste industries inc,AW,AW,True
+1318,alltel corp,AT.2,AT-2,True
+160329,alphabet inc,GOOGL,GOOGL,True
+62634,altaba inc,AABA,AABA,True
+14324,altera corp,ALTR.1,ALTR-1,True
+8543,altria group inc,MO,MO,True
+64768,amazon.com inc,AMZN,AMZN,True
+24287,ambac financial group inc,AMBC,AMBC,True
+10860,ameren corp,AEE,AEE,True
+1045,american airlines group inc,AAL,AAL,True
+65345,american capital ltd.,ACAS,ACAS,True
+1440,american electric power,AEP,AEP,True
+1447,american express co.,AXP,AXP,True
+1468,american greetings  -cl a,AM.1,AM-1,True
+1487,"american international group, inc.",AIG,AIG,True
+14565,american power conversion cp,APCC.,APCC-,True
+164708,ameriprise financial inc.,AMP,AMP,True
+31673,amerisourcebergen corp,ABC,ABC,True
+1602,amgen inc,AMGN,AMGN,True
+1619,amsouth bancorp,ASO.1,ASO-1,True
+1632,analog devices,ADI,ADI,True
+1651,andrew corp,ANDW,ANDW,True
+1663,anheuser-busch cos inc,BUD.2,BUD-2,True
+145046,anthem inc,ANTM,ANTM,False
+3221,aon plc,AON,AON,True
+31122,apollo education group inc,APOL,APOL,True
+1690,apple inc,AAPL,AAPL,True
+8488,applied biosystems inc,ABI.3,ABI-3,True
+1704,applied materials inc,AMAT,AMAT,True
+65904,applied micro circuits corp,AMCC,AMCC,True
+118122,aptiv plc,APTV,APTV,True
+1722,archer-daniels-midland co,ADM,ADM,True
+8787,archstone inc-redh,ASN,ASN,True
+157057,assurant inc.,AIZ,AIZ,True
+1581,at&t corp,T.2,T-2,True
+9899,at&t inc,T,T,True
+134845,at&t wireless services inc,AWE.2,AWE-2,True
+1878,autodesk inc,ADSK,ADSK,True
+1891,automatic data processing,ADP,ADP,True
+9063,autonation inc,AN,AN,True
+23809,autozone inc,AZO,AZO,True
+139662,avaya inc,5933B,,False
+3278,avis budget group inc,CAR,CAR,True
+1920,avon products,AVP,AVP,True
+7647,bank of america corp,BAC,BAC,True
+2019,bank of new york mellon corp,BK,BK,True
+1998,bank one corp,ONE.1,ONE-1,True
+2044,bard (c.r.) inc,BCR,BCR,True
+13365,barr pharmaceuticals inc,BRL,BRL,True
+2085,bausch & lomb hldgs  -redh,6583B,,False
+2086,baxter international inc,BAX,BAX,True
+11856,bb&t corp,BBT,BBT,True
+2849,bbva compass bancshares inc,BBVA1,BBVA1,False
+1408,beam inc,BEAM,BEAM,True
+11818,bear stearns companies inc,BSC.1,BSC-1,True
+2111,becton dickinson & co,BDX,BDX,True
+25338,bed bath & beyond inc,BBBY,BBBY,False
+2146,bellsouth corp,BLS,BLS,True
+2184,best buy co inc,BBY,BBY,True
+12123,big lots inc,BIG,BIG,True
+24468,biogen inc,BIIB,BIIB,False
+2226,biogen inc-old,BGEN,BGEN,True
+2230,biomet inc,5938B,,False
+2255,black & decker corp,BDK,BDK,True
+2269,block h & r inc,HRB,HRB,True
+14650,bmc software inc,BMC,BMC,True
+2285,boeing co,BA,BA,True
+25279,boston scientific corp,BSX,BSX,True
+2403,bristol-myers squibb co,BMY,BMY,True
+66708,broadcom corp,BRCM,BRCM,True
+2435,brown forman corp,BF.B,BF-B,True
+2444,brunswick corp,BC,BC,True
+2490,burlington northern santa fe,BRK3,BRK3,True
+65609,c h robinson worldwide inc,CHRW,CHRW,True
+3310,ca inc,CA,CA,True
+20423,caesars entertainment corp,CZR,CZR,True
+63605,calpine,8356B,,False
+2663,campbell soup co,CPB,CPB,True
+30990,capital one financial corp,COF,COF,True
+2751,cardinal health inc,CAH,CAH,True
+31549,caremark rx inc,CMX.1,CMX-1,True
+13498,carnival corp/plc (usa),CCL,CCL,True
+2817,caterpillar inc,CAT,CAT,True
+13599,celgene corp,CELG,CELG,True
+5742,centerpoint energy inc,CNP,CNP,True
+2845,centex corp,CTX.2,CTX-2,True
+2884,centurylink inc,CTL,CTL,True
+16751,charter one financial inc.,CF.6,CF-6,True
+3011,chiron corp,CHIR.1,CHIR-1,True
+3024,chubb corp,CB.1,CB-1,True
+28034,chubb ltd.,CB,CB,True
+64356,ciena corp,CIEN,CIEN,True
+2547,cigna corp,CI,CI,True
+14824,cincinnati financial corp,CINF,CINF,True
+30865,cinergy corp,DUK6,DUK6,True
+3062,cintas corp,CTAS,CTAS,True
+3054,circuit city stores inc,CCTYQ,CCTYQ,True
+20779,cisco systems inc,CSCO,CSCO,True
+149738,cit group inc,CIT,CIT,True
+61676,citrix systems inc,CTXS,CTXS,True
+3243,city group inc,C,C,True
+3121,clorox co/de,CLX,CLX,True
+149070,cme group inc,CME,CME,True
+3439,cms,CMS,CMS,True
+3144,coca-cola co,KO,KO,True
+12756,coca-cola european partners,CCEP,CCEP,True
+111864,cognizant tech solutions,CTSH,CTSH,True
+3170,colgate-palmolive co,CL,CL,True
+3226,comcast corp,CMCSA,CMCSA,True
+3231,comerica inc,CMA,CMA,True
+16784,commerce bancorp,CBH.1,CBH-1,True
+26011,compuware corp,CPWR.1,CPWR-1,True
+12884,comverse technology inc,CMVT,CMVT,True
+3362,conagra brands inc,CAG,CAG,True
+3373,concord efs inc,CE.2,CE-2,True
+3413,consolidated edison inc,ED,ED,True
+2710,constellation brands,STZ,STZ,True
+1995,constellation energy grp inc,CEG,CEG,True
+113419,convergys corp,CVG,CVG,True
+3497,cooper industries plc,CBE,CBE,True
+3502,cooper tire & rubber co,CTB,CTB,True
+3532,corning inc,GLW,GLW,True
+29028,costco wholesale corp,COST,COST,True
+3555,countrywide financial corp,CFC.3,CFC-3,True
+23877,coventry health care inc,CVH,CVH,True
+177264,covidien plc,COV,COV,True
+3580,crane co,CR,CR,True
+2574,csx corp,CSX,CSX,True
+3650,cummins inc,CMI,CMI,True
+7241,cvs health corp,CVS,CVS,True
+25340,d r horton inc,DHI,DHI,True
+3734,dana inc,DAN,DAN,True
+3735,danaher corp,DHR,DHR,True
+31846,darden restaurants inc,DRI,DRI,True
+62655,dean foods co,DF,DF,True
+3835,deere & co,DE,DE,True
+14489,dell technologies inc,DELL,DELL,True
+3851,delta air lines inc,DAL,DAL,True
+3863,deluxe corp,DLX,DLX,True
+3964,dillards inc  -cl a,DDS,DDS,True
+12206,directv,DTV.2,DTV-2,True
+177376,discover financial svcs,DFS,DFS,True
+3980,disney (walt) co,DIS,DIS,True
+4016,dollar general corp,DG,DG,True
+4029,dominion energy inc,D,D,True
+4040,donnelley (r r) & sons co,RRD,RRD,True
+4058,dover corp,DOV,DOV,True
+4062,dow jones & co inc,DJ,DJ,True
+3897,dte energy co,DTE,DTE,True
+4093,duke energy corp,DUK,DUK,True
+3336,dxc technology co,DXC,DXC,True
+25495,dynegy,DYN,DYN,True
+63501,e trade financial corp,ETFC,ETFC,True
+4194,eastman kodak co,KODK,KODK,True
+4199,eaton corp plc,ETN,ETN,True
+114524,ebay inc,EBAY,EBAY,True
+9846,edison international,EIX,EIX,True
+16721,electronic arts inc,EA,EA,True
+5074,electronic data systems corp,EDS.,EDS-,True
+174130,embarq corp,EQ.2,EQ-2,True
+12053,emc corp/ma,EMC,EMC,True
+4321,emerson electric co,EMR,EMR,True
+12589,encompass health corp,EHC,EHC,True
+10507,energy future holdings corp,0033A,,False
+7366,entergy corporation,ETR,ETR,True
+4423,equifax inc,EFX,EFX,True
+65048,equity office property tr,EOP,EOP,True
+14535,ew scripps  -cl a,SSP,SSP,True
+8539,exelon,EXC,EXC,True
+126296,expedia group inc,EXPE,EXPE,True
+4494,expeditors intl wash inc,EXPD,EXPD,True
+25356,express scripts holding co,ESRX,ESRX,True
+4560,family dollar stores,FDO,FDO,True
+15208,federal home loan mortg corp,FMCC,FMCC,True
+4601,federal national mortgage association,FNMA,FNMA,True
+66731,federated investors inc,FII,FII,True
+4598,fedex corp,FDX,FDX,True
+165993,fidelity national info svcs,FIS,FIS,True
+4640,fifth third bancorp,FITB,FITB,True
+25157,first data corp,FDC,FDC,True
+4737,first horizon national corp,FHN,FHN,True
+8099,firstenergy corp,FE,FE,True
+12635,fiserv inc,FISV,FISV,True
+13204,fisher scientific intl inc,FSH.2,FSH-2,True
+4764,fleetboston financial corp,FBF,FBF,True
+4818,fluor corp,FLR,FLR,True
+4839,ford motor co,F,F,True
+4843,forest laboratories  -cl a,FRX,FRX,True
+4885,"franklin resources, inc.",BEN,BEN,True
+157858,freescale semiconductor inc,BX1,BX1,True
+135484,frontier communications corp,FTR,FTR,True
+145049,gamestop corp,GME,GME,True
+4990,gap inc,GPS,GPS,True
+29345,gateway inc,GTW,GTW,True
+5046,general dynamics corp,GD,GD,True
+5047,general electric co,GE,GE,True
+5071,general mills inc,GIS,GIS,True
+5073,general motors co,GM,GM,True
+5125,genuine parts co,GPC,GPC,True
+158354,genworth financial inc,GNW,GNW,True
+12233,genzyme corp,GENZ,GENZ,True
+24856,gilead sciences inc,GILD,GILD,True
+5169,gillette co,G.1,G-1,True
+5216,golden west financial corp,GDW,GDW,True
+114628,goldman sachs group inc.,GS,GS,True
+5229,goodrich corp,GR,GR,True
+5234,goodyear tire & rubber co,GT,GT,True
+11300,graham holdings co,GHC,GHC,True
+5256,grainger (w w) inc,GWW,GWW,True
+31166,guidant corp,GDT,GDT,True
+128659,hancock john finl svcs inc,JHF,JHF,True
+12389,harley-davidson inc,HOG,HOG,True
+12788,harman international inds,HAR,HAR,True
+61739,hartford financial services,HIG,HIG,True
+5518,hasbro inc,HAS,HAS,True
+22260,hca healthcare inc,HCA,HCA,True
+12338,health management assoc,HMA,HMA,True
+5597,hershey co,HSY,HSY,True
+9411,hillshire brands co,HSH,HSH,True
+5643,hilton worldwide holdings,HLT,HLT,True
+5680,home depot inc,HD,HD,True
+1300,honeywell international inc,HON,HON,True
+160255,hospira inc,HSP,HSP,True
+5606,hp inc,HPQ,HPQ,True
+5735,hsbc finance corp,HBC1,HBC1,True
+122015,hudson city bancorp inc,HCBK,HCBK,True
+27914,humana inc,HUM,HUM,True
+5786,huntington bancshares,HBAN,HBAN,True
+26061,iac/interactivecorp,IAC,IAC,True
+3105,iheartmedia inc,IHTM,IHTM,True
+5878,illinois tool works,ITW,ITW,True
+63800,ims health holdings inc,IMS,IMS,True
+5959,ingersoll-rand plc,IR,IR,True
+11555,integrys energy group,WEC3,WEC3,True
+6008,intel corp,INTC,INTC,True
+163610,intercontinental exchange,ICE,ICE,True
+6136,interpublic group of cos,IPG,IPG,True
+6066,intl business machines corp,IBM,IBM,True
+6097,intl game technology,IGT.1,IGT-1,True
+27928,intuit inc,INTU,INTU,True
+5860,itt inc,ITT,ITT,True
+28195,jabil inc,JBL,JBL,True
+6216,jacobs engineering group inc,JEC,JEC,True
+137232,janus capital group,JNS,JNS,True
+6682,jefferies financial group inc,JEF,JEF,True
+6241,jefferson-pilot corp,JP.1,JP-1,True
+6266,johnson & johnson,JNJ,JNJ,True
+6268,johnson controls intl plc,JCI,JCI,True
+24032,jones group inc,JNY,JNY,True
+2968,jpmorgan chase & co,JPM,JPM,True
+121718,juniper networks inc,JNPR,JNPR,True
+6768,kate spade & co,KATE,KATE,True
+12689,kb home,KBH,KBH,True
+6375,kellogg co,K,K,True
+9783,key corp,KEY,KEY,True
+6799,keyspan corp,KSE,KSE,True
+6435,kimberly-clark corp,KMB,KMB,True
+112033,king pharmaceuticals inc,KG,KG,True
+6304,kla-tencor corp,KLAC,KLAC,True
+6475,knight-ridder inc,KRI,KRI,True
+25283,kohl's corp,KSS,KSS,True
+5568,kraft heinz co,KHC,KHC,True
+6502,kroger co,KR,KR,True
+6733,l brands inc,LB,LB,True
+110685,l3 technologies inc,LLL,LLL,True
+14960,laboratory cp of amer hldgs,LH,LH,True
+61567,lauder (estee) cos inc -cl a,EL,EL,True
+6653,legg mason inc,LM,LM,True
+6649,leggett & platt inc,LEG,LEG,True
+30128,lehman brothers holdings,LEHMQ,LEHMQ,True
+6669,lennar corp,LEN,LEN,True
+61552,lexmark intl inc  -cl a,LXK,LXK,True
+6730,lilly (eli) & co,LLY,LLY,True
+6742,lincolin national corp,LNC,LNC,True
+12216,linear technology corp,LLTC,LLTC,True
+6774,lockheed martin corp,LMT,LMT,True
+6781,loews corp,L,L,True
+6829,lowe's cos inc,LOW,LOW,True
+6529,lsi corp,LSI.1,LSI-1,True
+62599,lucent technologies inc,LU,LU,True
+4699,m&t bank corporation,MTB,MTB,True
+4611,macy's inc,M,M,True
+6994,manitowoc co,MTW,MTW,True
+24607,manor care inc,HCR.1,HCR-1,True
+28930,marriott intl inc,MAR,MAR,True
+7065,marsh & mclennan cos,MMC,MMC,True
+7067,marshall & ilsley corporation,MI.1,MI-1,True
+7085,masco corp,MAS,MAS,True
+7116,mattel inc,MAT,MAT,True
+14256,maxim integrated products,MXIM,MXIM,True
+7127,may department stores co,MAY.2,MAY-2,True
+7139,maytag corp,MYG.1,MYG-1,True
+13561,mbia inc,MBI,MBI,True
+23592,mbna corp,KRB,KRB,True
+7146,mccormick & co inc,MKC,MKC,True
+7154,mcdonald's corp,MCD,MCD,True
+7171,mckesson corp,MCK,MCK,True
+7186,medco health solutions inc,MHS,MHS,True
+24008,medimmune inc,MEDI,MEDI,True
+7228,medtronic plc,MDT,MDT,True
+7238,mellon financial corp,MEL.3,MEL-3,True
+7257,merck & co,MRK,MRK,True
+29095,mercury interactive corp,MERQ,MERQ,True
+7260,meredith corp,MDP,MDP,True
+7267,merrill lynch & co,BAC2,BAC2,True
+133768,metlife inc.,MET,MET,True
+24379,mgic investment corp,MTG,MTG,True
+27965,microchip technology inc,MCHP,MCHP,True
+7343,micron technology inc,MU,MU,True
+12141,microsoft corp,MSFT,MSFT,True
+7409,millipore corp,MIL.2,MIL-2,True
+7506,molex inc,MOLX,MOLX,True
+3505,molson coors brewing co,TAP,TAP,True
+142953,mondelez international inc,MDLZ,MDLZ,True
+64156,monster worldwide inc,MWW,MWW,True
+139665,moody's corp,MCO,MCO,True
+12124,morgan stanley,MS,MS,True
+7585,motorola solutions inc,MSI,MSI,True
+7637,mylan nv,MYL,MYL,True
+7711,national city corp,NCC,NCC,True
+7772,national semiconductor corp,NSM.2,NSM-2,True
+10121,navient corp,NAVI,NAVI,True
+6081,navistar international corp,NAV,NAV,True
+7648,ncr corp,NCR,NCR,True
+61591,netapp inc,NTAP,NTAP,True
+7866,new york times co  -cl a,NYT,NYT,True
+7875,newell brands inc,NWL,NWL,True
+24870,nextel communications inc,NXTL,NXTL,True
+4517,nextera energy inc,NEE,NEE,True
+7904,nicor inc,GAS.2,GAS-2,True
+7906,nike inc  -cl b,NKE,NKE,True
+7974,nisource inc,NI,NI,True
+7922,nordstrom inc,JWN,JWN,True
+7923,norfolk southern corp,NSC,NSC,True
+15202,north fork bancorporation,NFB,NFB,True
+7982,northern trust corp,NTRS,NTRS,True
+7985,northrop grumman corp,NOC,NOC,True
+11910,novell inc,NOVL,NOVL,True
+14623,novellus systems inc,NVLS.1,NVLS-1,True
+117768,nvidia corp,NVDA,NVDA,True
+166451,nyse euronext,NYX,NYX,True
+14624,office depot inc,ODP,ODP,True
+2290,officemax inc,OMX,OMX,True
+4066,omnicom group,OMC,OMC,True
+12142,oracle corp,ORCL,ORCL,True
+8253,paccar inc,PCAR,PCAR,True
+8304,pall corp,PLL.1,PLL-1,True
+8358,parker-hannifin corp,PH,PH,True
+25880,patterson cos inc,PDCO,PDCO,True
+8402,paychex inc,PAYX,PAYX,True
+8446,penney (j c) co,JCP,JCP,True
+8470,peoples energy corp,PGL.1,PGL-1,True
+25944,peoplesoft inc,PSFT.,PSFT-,True
+8694,pepco holdings inc,POM,POM,True
+119417,pepsi bottling group inc,PBG,PBG,True
+8479,pepsico inc,PEP,PEP,True
+4145,perkinelmer inc,PKI,PKI,True
+8530,pfizer inc,PFE,PFE,True
+8264,pg&e corp,PCG,PCG,True
+7536,pharmacia corp,PHA.1,PHA-1,True
+1075,pinnacle west capital corp,PNW,PNW,True
+8606,pitney bowes inc,PBI,PBI,True
+15709,plum creek timber co inc,PCL,PCL,True
+23943,pmc-sierra inc,PMCS,PMCS,True
+8245,pnc financial svcs group inc,PNC,PNC,True
+65554,power-one inc,PWER,PWER,True
+8455,ppl corp,PPL,PPL,True
+8717,precision castparts corp,PCP,PCP,True
+12138,price (t. rowe) group,TROW,TROW,True
+145701,principal financial grp inc.,PFG,PFG,True
+8762,procter & gamble co,PG,PG,True
+2783,progress energy inc,DUK8,DUK8,True
+13341,progressive corp - ohio,PGR,PGR,True
+2731,providian financial corporation,PVN,PVN,True
+143356,prudential financial inc.,PRU,PRU,True
+18699,ptc inc,PTC,PTC,True
+8810,public service entrp grp inc,PEG,PEG,True
+8823,pultegroup inc,PHM,PHM,True
+29791,qlogic corp,QLGC,QLGC,True
+24800,qualcomm inc,QCOM,QCOM,True
+64166,quest diagnostics inc,DGX,DGX,True
+8873,questar corp,STR,STR,True
+30095,quintiles transnational corp,0573B,,False
+61489,qwest communication intl inc,Q.2,Q-2,True
+64891,ralph lauren corp,RL,RL,True
+11135,rational software corp,RATL,RATL,True
+8972,raytheon co,RTN,RTN,False
+9004,reebok international ltd,RBK,RBK,True
+4674,regions financial corp,RF,RF,True
+120877,reynolds american inc,RAI,RAI,True
+2312,robert half intl inc,RHI,RHI,True
+9203,rockwell automation,ROK,ROK,True
+144066,rockwell collins,COL,COL,True
+10332,rs legacy corp,RSHCQ,RSHCQ,True
+9299,ryder system inc,R,R,True
+7163,s&p global inc,SPGI,SPGI,True
+63766,sabre holdings corp  -cl a,TSG.2,TSG-2,True
+9351,safeco corp,SAF,SAF,True
+9359,safeway inc,SWY,SWY,True
+61513,sandisk corp,SNDK,SNDK,True
+28139,sanmina corp,SANM,SANM,True
+17130,santander holdings usa inc,STD2,STD2,True
+9459,schering-plough,SGP,SGP,True
+13988,schwab (charles) corp,SCHW,SCHW,True
+9483,scientific-atlanta inc,SFA.1,SFA-1,True
+6307,sears holdings corp,SHLDQ,SHLDQ,True
+9563,sears roebuck & co,S.1,S-1,True
+8272,sempra energy,SRE,SRE,True
+63180,siebel systems inc,SEBL,SEBL,True
+9778,snap-on inc,SNA,SNA,True
+17110,solectron corp,SLR,SLR,True
+9880,south trust corp,SOTR,SOTR,True
+9850,southern company,SO,SO,True
+9882,southwest airlines,LUV,LUV,True
+10984,sprint corp,S,S,True
+9372,st jude medical inc,STJ,STJ,True
+9380,st paul cos,SPC.2,SPC-2,True
+10016,stanley black & decker inc,SWK,SWK,True
+15521,staples inc,SPLS,SPLS,True
+25434,starbucks corp,SBUX,SBUX,True
+5723,starwood hotels&resorts wrld,HOT,HOT,True
+10035,state street corp,STT,STT,True
+10115,stryker corp,SYK,SYK,True
+12136,sun microsystems inc,JAVA,JAVA,True
+60992,sunedison inc,SUNEQ,SUNEQ,True
+12144,sungard data systems inc,0139A,,False
+10187,suntrust banks inc.,STI,STI,False
+10190,supervalu inc,SVU,SVU,True
+15855,symantec corp,SYMC,SYMC,True
+10232,symbol technologies,SBL.2,SBL-2,True
+13041,synovus financial corp,SNV,SNV,True
+10247,sysco corp,SYY,SYY,True
+140541,tapestry inc,TPR,TPR,True
+3813,target corp,TGT,TGT,True
+177267,te connectivity ltd,TEL,TEL,True
+10277,teco energy inc,TE,TE,True
+4988,tegna inc,TGNA,TGNA,True
+10391,tektronix inc,TEK.1,TEK-1,True
+10420,tellabs inc,TLAB,TLAB,True
+7750,tenet healthcare corp,THC,THC,True
+178310,teradata corp,TDC,TDC,True
+10453,teradyne inc,TER,TER,True
+7991,terex corp,TEX,TEX,True
+10499,texas instruments inc,TXN,TXN,True
+10519,textron inc,TXT,TXT,True
+10530,thermo fisher scientific inc,TMO,TMO,True
+10540,thomas & betts corp,TNB,TNB,True
+13646,tiffany & co,TIF,TIF,True
+25056,time warner inc,TWX,TWX,True
+11672,tjx cos inc (the),TJX,TJX,True
+10614,torch mark corp,TMK,TMK,True
+10639,toys r us inc,1231B,,False
+62689,travellers cos. inc.,TRV,TRV,True
+10726,tribune media co,TRCO,TRCO,True
+62897,tupperware brands corp,TUP,TUP,True
+12886,twenty-first century fox inc,TFCFA,TFCFA,True
+10787,tyco international plc,TYC,TYC,True
+10793,tyson foods inc  -cl a,TSN,TSN,True
+4723,u s bancorp,USB,USB,True
+10867,union pacific corp,UNP,UNP,True
+10868,union planters corp,UPC.,UPC-,True
+2504,unisys corp,UIS,UIS,True
+10920,united parcel service inc,UPS,UPS,True
+10983,united technologies corp,UTX,UTX,True
+10903,unitedhealth group inc,UNH,UNH,True
+63669,univision communications inc,5952B,,False
+12726,unum group,UNM,UNM,True
+10974,ust inc,UST.1,UST-1,True
+11115,varian medical systems inc,VAR,VAR,True
+66368,verisign inc,VRSN,VRSN,True
+29356,veritas software corp,VRTS.1,VRTS-1,True
+2136,verizon communications inc,VZ,VZ,True
+11060,vf corp,VFC,VFC,True
+165675,viacom inc,VIAB,VIAB,True
+29241,viavi solutions inc,VIAV,VIAV,True
+136648,visteon corp,VC,VC,True
+4739,wachovia corp,WB.3,WB-3,True
+11264,walgreens boots alliance inc,WBA,WBA,True
+11259,walmart inc,WMT,WMT,True
+16243,washington mutual inc.,WAMUQ,WAMUQ,True
+14477,waste management inc,WM,WM,True
+61574,waters corp,WAT,WAT,True
+27766,wellpoint health netwrks inc,WLP.1,WLP-1,True
+8007,wellsfargo & co.,WFC,WFC,True
+11366,wendy's international inc,WEN.2,WEN-2,True
+175263,western union co,WU,WU,True
+11465,whirlpool corp,WHR,WHR,True
+24893,whole foods market inc,WFM,WFM,True
+174490,windstream holdings inc,WINMQ,WINMQ,True
+11535,winn-dixie stores inc,WINN,WINN,True
+11609,wrigley (wm) jr co,WWY,WWY,True
+1478,wyeth,WYE,WYE,True
+174729,wyndham destinations inc,WYND,WYND,True
+7977,xcel,XEL,XEL,True
+11636,xerox corp,XRX,XRX,True
+22325,xilinx inc,XLNX,XLNX,True
+24318,xl group ltd,XL,XL,True
+65417,yum brands inc,YUM,YUM,True
+144559,zimmer biomet holdings inc,ZBH,ZBH,True
+11687,zions bancorporation na,ZION,ZION,True
+13714,cbs corp,CBS,CBS,True
+140033,genon energy inc,GEN.3,GEN-3,True
+1567,trane inc,TT.2,TT-2,False
+1209,AIR PRODUCTS & CHEMICALS INC,APD,APD,True
+1356,ALCOA INC,AA.3,AA-3,True
+10405,ALLEGHENY TECHNOLOGIES INC,ATI,ATI,True
+1794,ASHLAND GLOBAL HOLDINGS INC,ASH,ASH,True
+1913,AVERY DENNISON CORP,AVY,AVY,True
+1988,BALL CORP,BLL,BLL,True
+2154,BEMIS CO INC,BMS,BMS,True
+4087,DU PONT (E I) DE NEMOURS,DD.2,DD-2,True
+29392,EASTMAN CHEMICAL CO,EMN,EMN,True
+4213,ECOLAB INC,ECL,ECL,True
+4371,ENGELHARD CORP,EC.2,EC-2,True
+14590,FREEPORT-MCMORAN INC,FCX,FCX,True
+5134,GEORGIA-PACIFIC CORP,GP.1,GP-1,True
+5306,GREAT LAKES CHEMICAL CORP,GLK.1,GLK-1,True
+5589,HERCULES INC,HPC,HPC,True
+6078,INTL FLAVORS & FRAGRANCES,IFF,IFF,True
+6104,INTL PAPER CO,IP,IP,True
+25124,LINDE PLC,LIN,LIN,True
+6821,LOUISIANA-PACIFIC CORP,LPX,LPX,True
+11446,MEADWESTVACO CORP,MWV,MWV,True
+140760,MONSANTO CO,MON,MON,True
+7881,NEWMONT GOLDCORP CORP,NEM,NEM,True
+8030,NUCOR CORP,NUE,NUE,True
+125533,PACTIV CORP,PTV,PTV,True
+8536,PHELPS DODGE CORP,PD.1,PD-1,True
+8247,PPG INDUSTRIES INC,PPG,PPG,True
+9217,ROHM AND HAAS CO,ROH,ROH,True
+9555,SEALED AIR CORP,SEE,SEE,True
+9667,SHERWIN-WILLIAMS CO,SHW,SHW,True
+9699,SIGMA-ALDRICH CORP,SIAL,SIAL,True
+10426,TEMPLE-INLAND INC,TIN,TIN,True
+62984,Titanium Metals Corp,TIE,TIE,True
+23978,UNITED STATES STEEL CORP,X,X,True
+11228,VULCAN MATERIALS CO,VMC,VMC,True
+11600,WORTHINGTON INDUSTRIES,WOR,WOR,True
+11923,ANADARKO PETROLEUM CORP,APC,APC,True
+10466,ANDEAVOR,ANDV,ANDV,True
+1678,APACHE CORP,APA,APA,True
+1976,BAKER HUGHES INC,BHI,BHI,True
+22794,BJ SERVICES CO,BJS.1,BJS-1,True
+15084,BURLINGTON RESOURCES INC,BR.2,BR-2,True
+27786,CHESAPEAKE ENERGY CORP,CHK,CHK,True
+2991,CHEVRON CORP,CVX,CVX,True
+120093,CNX RESOURCES CORPORATION,CNX,CNX,True
+8549,CONOCOPHILLIPS,COP,COP,True
+14934,DEVON ENERGY CORP,DVN,DVN,True
+4242,EL PASO CORP,EP,EP,True
+2270,ENSCO ROWAN PLC,ESV,ESV,True
+16478,EOG RESOURCES INC,EOG,EOG,True
+4503,EXXON MOBIL CORP,XOM,XOM,True
+5439,HALLIBURTON CO,HAL,HAL,True
+1380,HESS CORP,HES,HES,True
+6403,KERR-MCGEE CORP,KMG.1,KMG-1,True
+6310,KINDER MORGAN INC,KMI,KMI,True
+7017,MARATHON OIL CORP,MRO,MRO,True
+7152,MCDERMOTT INTL INC,MDR,MDR,True
+7620,MURPHY OIL CORP,MUR,MUR,True
+1661,NABORS INDUSTRIES LTD,NBR,NBR,True
+63892,NATIONAL OILWELL VARCO INC,NOV,NOV,True
+11925,NOBLE CORP PLC,NE,NE,True
+7912,NOBLE ENERGY INC,NBL,NBL,True
+8068,OCCIDENTAL PETROLEUM CORP,OXY,OXY,True
+142460,PEABODY ENERGY CORP,BTU,BTU,True
+6788,RANGE RESOURCES CORP,RRC,RRC,True
+9258,ROWAN COMPANIES PLC,RDC,RDC,True
+9465,SCHLUMBERGER LTD,SLB,SLB,True
+9772,SMITH INTERNATIONAL INC,SII,SII,True
+176282,SPECTRA ENERGY CORP,SE.7,SE-7,True
+10156,SUNOCO INC,SUN.1,SUN-1,True
+28338,TRANSOCEAN LTD,RIG,RIG,True
+11038,UNOCAL CORP,UCL,UCL,True
+15247,VALERO ENERGY CORP,VLO,VLO,True
+4367,WEATHERFORD INTL PLC,WFTIF,WFTIF,True
+11506,WILLIAMS COS INC,WMB,WMB,True
+28256,XTO ENERGY INC,XTO,XTO,True
+105365,AMERICAN TOWER CORP,AMT,AMT,True
+30490,APARTMENT INVST & MGMT CO,AIV,AIV,True
+29875,AVALONBAY COMMUNITIES INC,AVB,AVB,True
+64925,BOSTON PROPERTIES INC,BXP,BXP,True
+260774,CBRE GROUP INC,CBRE,CBRE,True
+28733,EQUITY RESIDENTIAL,EQR,EQR,True
+28119,GGP INC,GGP,GGP,True
+7063,HOST HOTELS & RESORTS INC,HST,HST,True
+24731,KIMCO REALTY CORP,KIM,KIM,True
+29984,PROLOGIS INC,PLD,PLD,True
+10096,PUBLIC STORAGE,PSA,PSA,True
+174022,REALOGY HOLDINGS CORP,RLGY,RLGY,True
+29389,SIMON PROPERTY GROUP INC,SPG,SPG,True
+27780,SITE CENTERS CORP,SITC,SITC,True
+11220,VORNADO REALTY TRUST,VNO,VNO,True
+11456,WEYERHAEUSER CO,WY,WY,True
+25338,"BEYOND, INC.",BYON,BYON,False
+25338,Bed Bath & Beyond Inc.,BYON,BYON,False
+4194,Eastman Kodak Company,KODK,KODK,True
+25338,"OVERSTOCK.COM, INC.",BYON,BYON,False
+8972,Raytheon Technologies Corporation,RTX,RTX,False
+10187,Truist Financial Corporation,TFC,TFC,False
+145046,anthem inc,ELV,ELV,False
+2849,bbva compass bancshares inc,BBVA,BBVA,False
+24468,biogen inc,BIIIB,BIIIB,False
+3980,kio,DIS,DIS,True
+1567,trane inc,TT,TT,False
+2663,CAMPBELL SOUP CO,CPB,CPB,True
+30990,CAPITAL ONE FINANCIAL CORP,COF,COF,True
+20779,CISCO SYSTEMS INC,CSCO,CSCO,True
+61676,CITRIX SYSTEMS INC,CTXS,CTXS,True
+29028,COSTCO WHOLESALE CORP,COST,COST,True
+3580,CRANE CO,CR,CR,True
+7241,CVS HEALTH CORP,CVS,CVS,True
+3734,DANA INC,DAN,DAN,True
+3835,DEERE & CO,DE,DE,True
+14489,DELL TECHNOLOGIES INC,DELL,DELL,True
+3851,DELTA AIR LINES INC,DAL,DAL,True
+3964,DILLARDS INC  -CL A,DDS,DDS,True
+177376,DISCOVER FINANCIAL SVCS,DFS,DFS,True
+4029,DOMINION ENERGY INC,D,D,True
+4040,DONNELLEY (R R) & SONS CO,RRD,RRD,True
+4885,FRANKLIN RESOURCES INC,BEN,BEN,True
+15855,SYMANTEC CORP,SYMC,SYMC,True
+62897,TUPPERWARE BRANDS CORP,TUP,TUP,True
+174729,WYNDHAM DESTINATIONS INC,WYND,WYND,True
+7977,XCEL ENERGY INC,XEL,XEL,True
+11636,XEROX CORP,XRX,XRX,True
+65417,YUM BRANDS INC,YUM,YUM,True
+144559,ZIMMER BIOMET HOLDINGS INC,ZBH,ZBH,True
+11687,ZIONS BANCORPORATION NA,ZION,ZION,True
